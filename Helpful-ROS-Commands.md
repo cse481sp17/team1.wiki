@@ -10,7 +10,7 @@
 
     rosmsg show <MessageName>  
 
-## Show the data published on a [ROS topic](https://github.com/cse481sp17/team1/wiki/ROS-Topics)  
+## Show the data published on a ROS [topic](https://github.com/cse481sp17/team1/wiki/ROS-Topics)  
 
     rostopic echo [topic]
 
