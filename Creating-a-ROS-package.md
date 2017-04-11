@@ -1,4 +1,4 @@
-[tutorial link](http://wiki.ros.org/ROS/Tutorials/CreatingPackage)
+[Tutorial link](http://wiki.ros.org/ROS/Tutorials/CreatingPackage)
 
 Change to the source space directory of the catkin workspace  
 
