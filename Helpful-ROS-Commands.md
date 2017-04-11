@@ -17,4 +17,16 @@ Usage:
 
 Example:  
 
-    $ rospack find roscpp
+    $ rospack find roscpp  
+
+## roscd  
+
+roscd allows you to change directory directly to a package or a stack  
+
+Usage:  
+
+    $ roscd [locationname[/subdir]]  
+
+Example:  
+
+    $ roscd roscpp  
