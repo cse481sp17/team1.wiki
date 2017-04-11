@@ -14,6 +14,6 @@
 
     rostopic echo [topic]
 
-## Display running [ROS nodes(https://github.com/cse481sp17/team1/wiki/ROS-Nodes)
+## Display running [ROS nodes](https://github.com/cse481sp17/team1/wiki/ROS-Nodes)
 
     rosnode list
