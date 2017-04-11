@@ -21,9 +21,7 @@ To add the workspace to your ROS environment you need to source the generated se
 
     $ . ~/catkin_ws/devel/setup.bash  
 
-## Customizing a package  
-
-# Adding more dependencies  
+## Adding more dependencies  
 
 In package.xml, you will find <build_depend></build_depend> and <run_depend></run_depend> tags for the current project dependencies. To add more, just add lines for the new dependencies.  
 
