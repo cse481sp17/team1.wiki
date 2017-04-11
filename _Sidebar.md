@@ -1,10 +1,10 @@
 # Menu
 [Home][home]
-[ROS][ros]
-* [Creating a ROS Package][rospkg]
-* [Helpful ROS Commands][roshelpful]
-* [ROS Filesystem tools][rosfs]
-* [ROS Nodes][rosnodes]
+ROS
+  * [Creating a ROS Package][rospkg]
+  * [Helpful ROS Commands][roshelpful]
+  * [ROS Filesystem tools][rosfs]
+  * [ROS Nodes][rosnodes]
 
 [home]: https://github.com/cse481sp17/team1/wiki
 [rospkg]: https://github.com/cse481sp17/team1/wiki/Creating-a-ROS-package
