@@ -3,13 +3,17 @@
 
 rospack allows you to get information about packages.  
 
-Usage:  
+Usage with find:  
 
     $ rospack find [package_name]  
 
-Example:  
+Example with find:  
 
     $ rospack find roscpp  
+
+Rospack also be used to show dependencies for a package:  
+
+    $ rospack depends1 [package_name]
 
 ## roscd  
 
