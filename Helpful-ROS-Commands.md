@@ -1,3 +1,3 @@
-#Start the Fetch Simulator  
+# Start the Fetch Simulator  
      
-roslaunch fetch_gazebo playground.launch
+    roslaunch fetch_gazebo playground.launch
