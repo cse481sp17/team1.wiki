@@ -2,8 +2,8 @@
 [Home][home]  
 
 ROS section:
-  * [Creating a ROS Package][rospkg]
   * [Helpful ROS Commands][roshelpful]
+  * [Creating a ROS Package][rospkg]
   * [ROS Filesystem tools][rosfs]
   * [ROS Nodes][rosnodes]
 
