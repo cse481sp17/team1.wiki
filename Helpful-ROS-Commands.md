@@ -2,7 +2,7 @@
      
     roslaunch fetch_gazebo playground.launch
 
-## Run a [ROS package](https://github.com/cse481sp17/team1/wiki/Creating-a-ROS-package)
+## Run a ROS [package](https://github.com/cse481sp17/team1/wiki/Creating-a-ROS-package)
 
     rosrun <PackageName> <ScriptName.py>
 
@@ -14,6 +14,6 @@
 
     rostopic echo [topic]
 
-## Display running [ROS nodes](https://github.com/cse481sp17/team1/wiki/ROS-Nodes)
+## Display running ROS [nodes](https://github.com/cse481sp17/team1/wiki/ROS-Nodes)
 
     rosnode list
