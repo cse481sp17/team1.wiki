@@ -12,7 +12,9 @@
 rospack allows you to get information about packages.  
 
 Usage:  
+
     $ rospack find [package_name]  
 
 Example:  
+
     $ rospack find roscpp
