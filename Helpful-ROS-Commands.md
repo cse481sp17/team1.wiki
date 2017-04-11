@@ -30,3 +30,15 @@ Usage:
 Example:  
 
     $ roscd roscpp  
+
+## rosls
+
+rosls allows you to ls directly in a package by name rather by absolute path  
+
+Usage:  
+
+    $ rosls [locationname[/subdir]]  
+
+Example:  
+
+    $ rosls applications  
