@@ -14,5 +14,5 @@ rospack allows you to get information about packages.
 Usage:  
     $ rospack find [package_name]  
 
-Example:
+Example:  
     $ rospack find roscpp
