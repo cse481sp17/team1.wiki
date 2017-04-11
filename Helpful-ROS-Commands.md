@@ -4,11 +4,11 @@
 
 ## Run a ROS [package](https://github.com/cse481sp17/team1/wiki/Creating-a-ROS-package)
 
-    rosrun <PackageName> <ScriptName.py>
+    rosrun [package_name] [script_name]
 
 ## Show a message  
 
-    rosmsg show <MessageName>  
+    rosmsg show [message_name]  
 
 ## Show the data published on a ROS [topic](https://github.com/cse481sp17/team1/wiki/ROS-Topics)  
 
