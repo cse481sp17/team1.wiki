@@ -18,10 +18,6 @@
 
     rosnode info <node_name>
 
-## Use a package name to run a node within a package
-
-    rosrun [package_name] [node_name]
-
 ## Cleaning the rosnode list  
 
     rosnode cleanup
