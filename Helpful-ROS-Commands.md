@@ -10,4 +10,10 @@
 
     rosmsg show <MessageName>  
 
-## [ROS Nodes](https://github.com/cse481sp17/team1/wiki/ROS-Nodes)
+## Show the data published on a [ROS topic](https://github.com/cse481sp17/team1/wiki/ROS-Topics)  
+
+    rostopic echo [topic]
+
+## Display running [ROS nodes(https://github.com/cse481sp17/team1/wiki/ROS-Nodes)
+
+    rosnode list
