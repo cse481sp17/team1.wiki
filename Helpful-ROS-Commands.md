@@ -2,7 +2,7 @@
      
     roslaunch fetch_gazebo playground.launch
 
-## Run a package
+## Run a [ROS package](https://github.com/cse481sp17/team1/wiki/Creating-a-ROS-package)
 
     rosrun <PackageName> <ScriptName.py>
 
