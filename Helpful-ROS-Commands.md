@@ -22,4 +22,4 @@
 
     rosrun rqt_graph rqt_graph
 
-![graph](https://i.gyazo.com/01fbc9b30dee600b9476395c752a1277.png)
+![graph](http://i.imgur.com/tVVGVp6.png4)
