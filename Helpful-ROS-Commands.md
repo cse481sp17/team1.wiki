@@ -17,3 +17,9 @@
 ## Display running ROS [nodes](https://github.com/cse481sp17/team1/wiki/ROS-Nodes)
 
     rosnode list
+
+## Show a dynamic graph of what is going on with the system
+
+    rosrun rqt_graph rqt_graph
+
+![graph](https://i.gyazo.com/01fbc9b30dee600b9476395c752a1277.png)
