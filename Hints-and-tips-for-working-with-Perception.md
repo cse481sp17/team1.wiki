@@ -10,7 +10,7 @@ What to run:
 
 5. To create a topic /mock_point_cloud with some .bag file, do 'rosrun applications pointcloud_demo ~/data/<something.bag>'
 
-6. To verify that /mock_point_cloud is up, in rviz, set PointCloud2 to /mock_point_cloud or use rostopic echo /mock_point_cloud (this will print a ton of numbers)
+6. To verify that /mock_point_cloud is up, in rviz, set PointCloud2 to /mock_point_cloud or use rostopic ping /mock_point_cloud
 
 7. To run our perception demo, do 'rosrun perception point_cloud_demo cloud_in:=mock_point_cloud' (replace mock_point_cloud with the camera if we are using the real robot (BUT the robot's camera switches the z and x axes, so this will mess up any previous cropping))
 
