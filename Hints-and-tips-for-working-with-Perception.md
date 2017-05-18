@@ -12,7 +12,7 @@ What to run:
 
 6. To verify that /mock_point_cloud is up, in rviz, set PointCloud2 to /mock_point_cloud or use rostopic ping /mock_point_cloud
 
-7. To run our perception demo, do 'rosrun perception point_cloud_demo cloud_in:=mock_point_cloud' (replace mock_point_cloud with the camera if we are using the real robot (BUT the robot's camera switches the z and x axes, so this will mess up any previous cropping))
+7. To run our perception demo, do 'rosrun perception point_cloud_demo cloud_in:=mock_point_cloud' (replace mock_point_cloud with /head_camera/depth_registered/points if we are using the real robot)
 
 
 How to save a new point cloud from the robot:
