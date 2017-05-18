@@ -19,7 +19,7 @@ How to save a new point cloud from the robot:
 
 1. setrobot astro
 
-2 (optional). run rviz on the robot and add a PointCloud2 with the head camera as a topic to see the cloud before you save it
+2. (optional). run rviz on the robot and add a PointCloud2 with the head camera as a topic to see the cloud before you save it
 
 3. rosrun perception save_cloud ~/data/<somenewname.bag>
 
